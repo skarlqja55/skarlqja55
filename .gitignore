@@ -1,0 +1,15 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config_local.*
+
+# Local tooling and generated files
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+build/
