@@ -13,9 +13,9 @@
 
 | 프로젝트 | 내가 맡은 일 | 사용 기술 |
 |---|---|---|
-| [음식물쓰레기 관제 시스템](https://github.com/skarlqja55/waste-bin-monitor) | 2인 팀의 프로그래밍 총괄, 하드웨어 제작과 일부 배선. 센서에서 웹 관제·현장 알림까지 이어지는 시스템을 통합했습니다. | STM32F411RE, Arduino, Raspberry Pi, C, TCP, MariaDB, OpenCV |
-| [STM32 두더지 잡기](https://github.com/skarlqja55/STM32-Whack-a-mole) | 4인 팀에서 조이스틱 입력·LCD1602 출력 구현, 스테이지 로직 수정과 모듈 통합·검증을 맡았습니다. | C, STM32 HAL, ADC, I²C, CMake |
-| [알약 분류 및 개수 카운팅](https://github.com/skarlqja55/pill-classification-system) | 2인 팀에서 라벨링·모델 학습을 함께 하고 PySide6 화면 설계와 통합 디버깅을 맡았습니다. | Python, YOLOv8s, OpenCV, PySide6 |
+| [음식물쓰레기 관제 시스템](https://github.com/skarlqja55/Project-WasteBinMonitor) | 2인 팀의 프로그래밍 총괄, 하드웨어 제작과 일부 배선. 센서에서 웹 관제·현장 알림까지 이어지는 시스템을 통합했습니다. | STM32F411RE, Arduino, Raspberry Pi, C, TCP, MariaDB, OpenCV |
+| [STM32 두더지 잡기](https://github.com/skarlqja55/Project-STM32-WhackAMole) | 4인 팀에서 조이스틱 입력·LCD1602 출력 구현, 스테이지 로직 수정과 모듈 통합·검증을 맡았습니다. | C, STM32 HAL, ADC, I²C, CMake |
+| [알약 분류 및 개수 카운팅](https://github.com/skarlqja55/Project-PillClassification) | 2인 팀에서 라벨링·모델 학습을 함께 하고 PySide6 화면 설계와 통합 디버깅을 맡았습니다. | Python, YOLOv8s, OpenCV, PySide6 |
 
 ## Tech Stack
 
