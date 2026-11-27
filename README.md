@@ -1,11 +1,15 @@
-# 남기범 | 임베디드 시스템 SW · 자동화 제어 SW
+# 남기범 | Embedded Software Developer
 
-센서 입력을 장치 제어와 운영 화면까지 연결하는 소프트웨어를 만들고 있습니다. 임베디드 시스템, 로봇, 스마트물류와 산업 자동화에 관심이 있습니다.
+**Embedded Linux · Firmware · Automation & Control**
+
+기계공학을 바탕으로 센서와 구동 장치의 동작을 이해하고, 펌웨어·통신·운영 화면을 하나의 제어 시스템으로 연결합니다. 팀 프로젝트에서 STM32 기반 입출력 제어와 Raspberry Pi를 활용한 시스템 통합을 경험했습니다. 임베디드 시스템과 산업 자동화에 관심이 있습니다.
 
 - 아주대학교 기계공학과 졸업
 - 서울기술교육센터 온디바이스 AI SW 개발자 과정 1기
 
-## 대표 프로젝트
+![C](https://img.shields.io/badge/C-285580?style=flat) ![C++](https://img.shields.io/badge/C%2B%2B-285580?style=flat) ![Python](https://img.shields.io/badge/Python-285580?style=flat) ![STM32](https://img.shields.io/badge/STM32-365E55?style=flat) ![Embedded Linux](https://img.shields.io/badge/Embedded%20Linux-365E55?style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-365E55?style=flat)
+
+## Featured Projects
 
 | 프로젝트 | 내가 맡은 일 | 사용 기술 |
 |---|---|---|
@@ -13,7 +17,9 @@
 | [STM32 두더지 잡기](https://github.com/skarlqja55/STM32-Whack-a-mole) | 4인 팀에서 조이스틱 입력·LCD1602 출력 구현, 스테이지 로직 수정과 모듈 통합·검증을 맡았습니다. | C, STM32 HAL, ADC, I²C, CMake |
 | [알약 분류 및 개수 카운팅](https://github.com/skarlqja55/pill-classification-system) | 2인 팀에서 라벨링·모델 학습을 함께 하고 PySide6 화면 설계와 통합 디버깅을 맡았습니다. | Python, YOLOv8s, OpenCV, PySide6 |
 
-## 수업에서 실습한 기술
+## Tech Stack
+
+프로젝트와 교육 실습에서 사용하거나 학습한 기술입니다.
 
 | 분야 | 경험 |
 |---|---|
@@ -26,19 +32,13 @@
 | 엣지 AI 플랫폼 | NVIDIA Jetson 학습 |
 | 협업 | Git, GitHub, Jira |
 
-[Windows C 콘솔 실습](https://github.com/skarlqja55/msvc-project) · [Python 알고리즘 풀이](https://github.com/skarlqja55/coding)
+## Technical Practice
 
-## 수업 실습 기록
+- [Practice-EmbeddedLinux](https://github.com/skarlqja55/Practice-EmbeddedLinux) · Raspberry Pi LED/KEY 문자 디바이스 드라이버 실습 개요
+- [Practice-STM32](https://github.com/skarlqja55/Practice-STM32) · ADC DMA·LM35 온도 측정과 USART2 Receive-to-Idle DMA 실습 개요
+- [Windows C 콘솔 실습](https://github.com/skarlqja55/msvc-project) · [Python 알고리즘 풀이](https://github.com/skarlqja55/coding)
 
-- [Practice-EmbeddedLinux](https://github.com/skarlqja55/Practice-EmbeddedLinux) · Raspberry Pi LED/KEY 문자 디바이스 실습 정리
-- [Practice-STM32](https://github.com/skarlqja55/Practice-STM32) · ADC DMA·LM35 및 USART2 Receive-to-Idle DMA 실습 정리
+## Currently Learning
 
-## 기초를 익히고 있는 분야
-
-- **Yocto·BSP** — 임베디드 Linux 이미지와 보드 지원 패키지의 기초를 학습하고 있습니다.
-
-## 앞으로의 개발 계획
-
-- STM32F446의 FreeRTOS·CAN 제어와 Linux SocketCAN
-- TurtleBot3 Burger, ROS 2·SLAM·Nav2, OMX-AI 로봇팔
-- 스마트물류 자동화 팀 프로젝트 통합
+- **기초 학습 중** · Yocto의 임베디드 Linux 이미지 구성과 BSP의 역할
+- **향후 학습 및 개발 예정** · STM32F446의 FreeRTOS·CAN 제어, Linux SocketCAN, TurtleBot3 Burger, ROS 2·SLAM·Nav2, OMX-AI 로봇팔, 스마트물류 자동화 팀 프로젝트 통합
