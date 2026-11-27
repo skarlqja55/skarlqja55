@@ -54,6 +54,8 @@ Arduino로 쓰레기통 3개의 적재량을 측정해 Raspberry Pi로 전송하
 
 [Project-WasteBinMonitor](https://github.com/skarlqja55/Project-WasteBinMonitor)
 
+<img src="https://raw.githubusercontent.com/skarlqja55/Project-WasteBinMonitor/main/docs/images/route-demo.jpg" alt="실제 모형의 웹캠 영상 위에 OpenCV로 표시한 A → C 수거 경로" width="480">
+
 ### 🎮 STM32 두더지 잡기
 
 STM32에서 버튼 7개와 LED로 두더지 잡기 게임을 구현했습니다. 조이스틱과 LCD1602로 메뉴를 조작하며, 점수·사운드·순위 기록을 제공합니다.
