@@ -5,7 +5,7 @@
 
 ## About Me
 
-기계공학을 바탕으로 센서와 구동 장치의 동작을 이해하고, **펌웨어·통신·운영 화면을 하나의 제어 시스템으로 연결**합니다. 팀 프로젝트에서 STM32 기반 입출력 제어, Raspberry Pi·TOPST 기반 NPU 추론 시스템 통합 및 통신·상태 제어를 경험했습니다. 임베디드 시스템과 산업 자동화에 관심이 있습니다.
+기계공학을 바탕으로 센서와 구동 장치의 동작을 이해하고, **펌웨어·통신·운영 화면을 하나의 제어 시스템으로 연결**합니다. 팀 프로젝트에서 STM32 기반 입출력 제어와 Raspberry Pi·TOPST 기반 NPU 추론 환경 구성 및 검증을 경험했습니다. 임베디드 시스템과 산업 자동화에 관심이 있습니다.
 
 - 아주대학교 기계공학과 졸업
 - 서울기술교육센터 온디바이스 AI SW 개발자 과정 1기
@@ -16,10 +16,11 @@
 
 Raspberry Pi 5와 TOPST AI-G·D3-G의 사람 및 장애물 검출 결과를 통합하여 A* 기반 경로를 생성하고, 검출 오류나 응답 지연 시 경로 표시를 제한하는 보행 보조 시제품입니다.
 
-- **담당** · 4인 팀에서 Pi160 Navigation Core 개발, 보드 간 통신 및 Sequence·CRC32 검증, 경로 탐색, 상태 관리와 Replay 테스트를 수행했습니다.
-- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A*
+- **본인 담당** · 4인 팀에서 BEV-CAM 설치·촬영, Raspberry Pi 5와 TOPST AI-G 네트워크 연결 및 SSH/SCP 이미지 전송, YOLOv8s NPU 사람 검출 스모크 테스트, 테스트 이미지 수집·공유를 수행했습니다.
+- **팀 구현** · Pi160 Navigation Core, 보드 간 TCP 통신과 Sequence·CRC32 검증, ROI/Grid Map 기반 A* 탐색, 상태 관리 및 Replay 검증.
+- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A* (팀 전체 시스템 기준)
 
-[Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [Navigation Core](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
+[Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [팀 Navigation Core 설계](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
 
 ### 🗑️ 음식물쓰레기 관제 시스템
 
