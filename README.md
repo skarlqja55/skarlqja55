@@ -5,45 +5,21 @@
 
 ## About Me
 
-기계공학을 바탕으로 센서와 구동 장치의 동작을 이해하고, **펌웨어·통신·운영 화면을 하나의 제어 시스템으로 연결**합니다. 팀 프로젝트에서 STM32 기반 입출력 제어와 Raspberry Pi를 활용한 시스템 통합을 경험했습니다. 임베디드 시스템과 산업 자동화에 관심이 있습니다.
+기계공학을 바탕으로 센서와 구동 장치의 동작을 이해하고, **펌웨어·통신·운영 화면을 하나의 제어 시스템으로 연결**합니다. 팀 프로젝트에서 STM32 기반 입출력 제어, Raspberry Pi·TOPST 기반 NPU 추론 시스템 통합 및 통신·상태 제어를 경험했습니다. 임베디드 시스템과 산업 자동화에 관심이 있습니다.
 
 - 아주대학교 기계공학과 졸업
 - 서울기술교육센터 온디바이스 AI SW 개발자 과정 1기
 
-## Tech Stack
-
-프로젝트와 교육 실습에서 사용하거나 학습한 기술입니다.
-
-### Languages
-
-<img src="assets/badges/c.png" alt="C" width="56" height="29"> <img src="assets/badges/cpp.png" alt="C++" width="77" height="29"> <img src="assets/badges/python.png" alt="Python" width="98" height="29">
-
-### Embedded & Firmware
-
-<img src="assets/badges/stm32.png" alt="STM32" width="95" height="29"> <img src="assets/badges/linux.png" alt="Embedded Linux" width="167" height="29"> <img src="assets/badges/raspberry-pi.png" alt="Raspberry Pi" width="140" height="29"> <img src="assets/badges/arduino.png" alt="Arduino" width="104" height="29"> <img src="assets/badges/esp8266.png" alt="ESP8266" width="110" height="29">
-
-- **MCU·주변장치** · STM32F411, Arduino, ESP8266. GPIO·EXTI, UART·DMA, ADC, 타이머·PWM, I²C로 입력과 출력을 연결했습니다.
-- **임베디드 Linux** · Raspberry Pi 커널 빌드와 디바이스 드라이버 실습. 인터럽트, 커널 타이머, `poll`, `ioctl`, 커널 스레드를 실습했고 `mmap`의 기초를 학습했습니다.
-
-### Communication
-
-<img src="assets/badges/tcp-ip.png" alt="TCP/IP" width="93" height="29"> <img src="assets/badges/uart.png" alt="UART" width="85" height="29"> <img src="assets/badges/i2c.png" alt="I²C" width="66" height="29"> <img src="assets/badges/bluetooth.png" alt="Bluetooth" width="118" height="29">
-
-- TCP/IP 소켓, `select`, POSIX 스레드(pthread), Bluetooth
-
-### AI & GUI
-
-<img src="assets/badges/yolo.png" alt="YOLO" width="85" height="29"> <img src="assets/badges/opencv.png" alt="OpenCV" width="104" height="29"> <img src="assets/badges/jetson.png" alt="NVIDIA Jetson" width="148" height="29"> <img src="assets/badges/qt.png" alt="Qt" width="63" height="29"> <img src="assets/badges/pyside6.png" alt="PySide6" width="105" height="29"> <img src="assets/badges/sqlite.png" alt="SQLite" width="94" height="29">
-
-- **비전** · YOLOv8·YOLO11, OpenCV를 이용한 객체 탐지. 알약 프로젝트에서는 웹캠 영상의 클래스별 개수를 셌습니다.
-- **GUI·HMI** · PySide6, Qt Widgets, Signal/Slot, Qt Charts, SQLite를 이용한 센서 데이터 표시·조회
-- **엣지 AI 플랫폼** · NVIDIA Jetson 학습
-
-### Development Tools
-
-<img src="assets/badges/git.png" alt="Git" width="67" height="29"> <img src="assets/badges/github.png" alt="GitHub" width="97" height="29"> <img src="assets/badges/cmake.png" alt="CMake" width="94" height="29"> <img src="assets/badges/jira.png" alt="Jira" width="70" height="29">
-
 ## Featured Projects
+
+### Pathfinder — NPU 기반 보행 경로 안내 시스템
+
+Raspberry Pi 5와 TOPST AI-G·D3-G의 사람 및 장애물 검출 결과를 통합하여 A* 기반 경로를 생성하고, 검출 오류나 응답 지연 시 경로 표시를 제한하는 보행 보조 시제품입니다.
+
+- **담당** · 4인 팀에서 Pi160 Navigation Core 개발, 보드 간 통신 및 Sequence·CRC32 검증, 경로 탐색, 상태 관리와 Replay 테스트를 수행했습니다.
+- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A*
+
+[Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [Navigation Core](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
 
 ### 🗑️ 음식물쓰레기 관제 시스템
 
@@ -78,14 +54,40 @@ STM32에서 버튼 7개와 LED로 두더지 잡기 게임을 구현했습니다.
 
 <img src="https://raw.githubusercontent.com/skarlqja55/Project-PillClassification/main/main_screen.png" alt="웹캠 영상과 알약 유형별 개수 및 예상 일수를 표시하는 PySide6 실행 화면" width="480">
 
-## Technical Practice
+## Tech Stack
 
-- [Practice-EmbeddedLinux](https://github.com/skarlqja55/Practice-EmbeddedLinux) · Raspberry Pi LED/KEY 문자 디바이스 드라이버 실습 개요
-- [Practice-STM32](https://github.com/skarlqja55/Practice-STM32) · ADC DMA·LM35 온도 측정과 USART2 Receive-to-Idle DMA 실습 개요
-- [Windows C 콘솔 실습](https://github.com/skarlqja55/msvc-project)
-- [Python 알고리즘 풀이](https://github.com/skarlqja55/coding)
+프로젝트 및 교육 과정에서 사용한 주요 기술입니다.
+
+### Languages
+
+<img src="assets/badges/c.png" alt="C" width="56" height="29"> <img src="assets/badges/cpp.png" alt="C++" width="77" height="29"> <img src="assets/badges/python.png" alt="Python" width="98" height="29">
+
+### Embedded & Firmware
+
+<img src="assets/badges/stm32.png" alt="STM32" width="95" height="29"> <img src="assets/badges/linux.png" alt="Embedded Linux" width="167" height="29"> <img src="assets/badges/raspberry-pi.png" alt="Raspberry Pi" width="140" height="29"> <img src="assets/badges/arduino.png" alt="Arduino" width="104" height="29"> <img src="assets/badges/esp8266.png" alt="ESP8266" width="110" height="29">
+
+- **MCU·주변장치** · STM32F411, Arduino, ESP8266. GPIO·EXTI, UART·DMA, ADC, 타이머·PWM, I²C로 입력과 출력을 연결했습니다.
+- **임베디드 Linux** · Raspberry Pi 커널 빌드와 디바이스 드라이버 실습. 인터럽트, 커널 타이머, `poll`, `ioctl`, 커널 스레드를 실습했고 `mmap`의 기초를 학습했습니다.
+
+### Communication
+
+<img src="assets/badges/tcp-ip.png" alt="TCP/IP" width="93" height="29"> <img src="assets/badges/uart.png" alt="UART" width="85" height="29"> <img src="assets/badges/i2c.png" alt="I²C" width="66" height="29"> <img src="assets/badges/bluetooth.png" alt="Bluetooth" width="118" height="29">
+
+- TCP/IP 소켓, `select`, POSIX 스레드(pthread), Bluetooth
+
+### AI & GUI
+
+<img src="assets/badges/yolo.png" alt="YOLO" width="85" height="29"> <img src="assets/badges/opencv.png" alt="OpenCV" width="104" height="29"> <img src="assets/badges/jetson.png" alt="NVIDIA Jetson" width="148" height="29"> <img src="assets/badges/qt.png" alt="Qt" width="63" height="29"> <img src="assets/badges/pyside6.png" alt="PySide6" width="105" height="29"> <img src="assets/badges/sqlite.png" alt="SQLite" width="94" height="29">
+
+- **비전** · YOLOv8·YOLO11, OpenCV를 이용한 객체 탐지. 알약 프로젝트에서는 웹캠 영상의 클래스별 개수를 셌습니다.
+- **GUI·HMI** · PySide6, Qt Widgets, Signal/Slot, Qt Charts, SQLite를 이용한 센서 데이터 표시·조회
+- **엣지 AI 플랫폼** · TOPST AI-G의 YOLOv8s NPU 추론 및 Raspberry Pi 연동, NVIDIA Jetson 학습
+
+### Development Tools
+
+<img src="assets/badges/git.png" alt="Git" width="67" height="29"> <img src="assets/badges/github.png" alt="GitHub" width="97" height="29"> <img src="assets/badges/cmake.png" alt="CMake" width="94" height="29"> <img src="assets/badges/jira.png" alt="Jira" width="70" height="29">
 
 ## Currently Learning
 
-- **기초 학습 중** · Yocto의 임베디드 Linux 이미지 구성과 BSP의 역할
-- **향후 학습 및 개발 예정** · STM32F446의 FreeRTOS·CAN 제어, Linux SocketCAN, TurtleBot3 Burger, ROS 2·SLAM·Nav2, OMX-AI 로봇팔, 스마트물류 자동화 팀 프로젝트 통합
+- Yocto 기반 임베디드 Linux 이미지 구성 및 BSP
+- C++ 시스템 통합, CAN·ROS 2 기반 스마트 물류 자동화 프로젝트 (개발 중)
