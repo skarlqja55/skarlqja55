@@ -27,9 +27,14 @@ Arduino로 쓰레기통 3개의 적재량을 측정해 Raspberry Pi로 전송하
 
 Raspberry Pi 5와 TOPST AI-G·D3-G의 사람 및 장애물 검출 결과를 통합하여 A* 기반 경로를 생성하고, 검출 오류나 응답 지연 시 경로 표시를 제한하는 보행 보조 시제품입니다.
 
-- **본인 담당** · 4인 팀에서 BEV-CAM 설치·촬영, Raspberry Pi 5와 TOPST AI-G 네트워크 연결 및 SSH/SCP 이미지 전송, YOLOv8s NPU 사람 검출 스모크 테스트, 테스트 이미지 수집·공유를 수행했습니다.
-- **팀 구현** · Pi160 Navigation Core, 보드 간 TCP 통신과 Sequence·CRC32 검증, ROI/Grid Map 기반 A* 탐색, 상태 관리 및 Replay 검증.
-- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A* (팀 전체 시스템 기준)
+- **공식 담당 역할** · Pi160 Core (4인 팀 프로젝트). 프로젝트 문서 v4(2026.12.21) 기준 담당 범위는 다음과 같습니다.
+  - FR-01: 동일 BEV-CAM JPEG를 AI-G·D3-G 두 보드에 전송
+  - FR-04: 동일 프레임의 장애물 검출 결과를 이용한 A* 경로 탐색
+  - FR-05: 사람·오래된 입력·잘못된 응답 발생 시 경로 숨김, 정상 결과 쌍 3회 연속 수신 후 표시 재개
+  - FR-08: Restart 기반 새 세션 및 프레임 번호 초기화
+  - FR-12: 순수 Core의 Replay 재현성 검증
+- **본인 수행 경험** · BEV-CAM 설치·촬영, Raspberry Pi 5–TOPST AI-G 네트워크 연결 및 SSH/SCP 이미지 전송, YOLOv8s NPU 사람 검출 스모크 테스트, 테스트 이미지 수집·공유. Core의 상세 구현은 팀 전체 결과물입니다.
+- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A* (팀 시스템 기준)
 
 [Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [팀 Navigation Core 설계](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
 
