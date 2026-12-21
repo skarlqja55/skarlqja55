@@ -23,28 +23,18 @@ Arduino로 쓰레기통 3개의 적재량을 측정해 Raspberry Pi로 전송하
 
 <img src="https://raw.githubusercontent.com/skarlqja55/Project-WasteBinMonitor/main/docs/images/route-demo.jpg" alt="실제 모형의 웹캠 영상 위에 OpenCV로 표시한 A → C 수거 경로" width="480">
 
-### Pathfinder — NPU 기반 보행 경로 안내 시스템
+### 🧭 Pathfinder — NPU 기반 보행 경로 안내 시스템
 
-Raspberry Pi 5에서 TOPST AI-G의 YOLOv8s 기반 사람 검출 결과와 D3-G의 OpenCV 기반 바닥 검출 결과(장애물 영역)를 통합하여 A* 기반 경로를 생성하고, 사람 검출·응답 오류·지연 시 경로 표시를 제한하는 보행 보조 시제품입니다.
+Raspberry Pi 5에서 TOPST AI-G의 YOLOv8s 사람 검출 결과와 D3-G의 OpenCV 장애물 검출 결과를 통합하여 A* 경로를 표시합니다. 사람 검출·응답 오류·지연이 발생하면 경로 표시를 제한하는 시제품입니다.
 
-- **공식 담당 역할** · Pi160 Core (4인 팀 프로젝트). 프로젝트 문서 v4(2026.12.21) 기준 담당 범위는 다음과 같습니다.
-  - FR-01: 동일 BEV-CAM JPEG를 AI-G·D3-G 두 보드에 전송
-  - FR-04: 동일 프레임의 D3-G 바닥 검출 결과에서 장애물 영역을 구성하고 A* 경로 탐색
-  - FR-05: 사람·오래된 입력·잘못된 응답 발생 시 경로 숨김, 정상 결과 쌍 3회 연속 수신 후 표시 재개
-  - FR-08: Restart 기반 새 세션 및 프레임 번호 초기화
-  - FR-12: 순수 Core의 Replay 재현성 검증
-- **본인 수행 경험** · BEV-CAM 설치·촬영, Raspberry Pi 5–TOPST AI-G 네트워크 연결 및 SSH/SCP 이미지 전송, YOLOv8s NPU 사람 검출 스모크 테스트, 테스트 이미지 수집·공유. Core의 상세 구현은 팀 전체 결과물입니다.
-- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A* (팀 시스템 기준)
+- **담당** · 4인 팀의 공식 Pi160 Core 담당. 직접 수행한 작업은 BEV-CAM 설치·촬영, Raspberry Pi 5–TOPST AI-G 네트워크 연결, SSH/SCP 이미지 전송, NPU 사람 검출 검증 및 테스트 이미지 수집입니다. Core 상세 구현은 팀 결과물입니다.
+- **기술** · Raspberry Pi 5, Embedded Linux, TOPST NPU, TCP/IP, Python, YOLOv8s, OpenCV, A* (팀 시스템 기준)
 
-[Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [팀 Navigation Core 설계](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
+[Project-Pathfinder](https://github.com/skarlqja55/Project-Pathfinder) · [팀 원본 저장소](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild)
 
 <img src="assets/pathfinder-demo.jpg" alt="팀 발표용 MOCK 시연 화면: 격자에 장애물과 START–GOAL 우회 경로를 표시한 카메라 영상" width="480">
 
-*팀 시연 영상 42초 장면 — 모의(MOCK) 주행 화면이며, 실제 로버 주행 제어를 구현한 결과는 아닙니다.*
-
-<img src="assets/pathfinder-route-gate.jpg" alt="팀 발표자료의 사람 검출 시 경로 표시 차단 및 재계획 화면 비교" width="480">
-
-*팀 발표자료 8쪽 — 사람 검출 시 경로 숨김과 재계획 예시.*
+*팀 MOCK 시연 화면 — 실제 로버 주행 제어는 포함하지 않습니다.*
 
 ### 🎮 STM32 두더지 잡기
 
