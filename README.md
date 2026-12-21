@@ -12,16 +12,6 @@
 
 ## Featured Projects
 
-### Pathfinder — NPU 기반 보행 경로 안내 시스템
-
-Raspberry Pi 5와 TOPST AI-G·D3-G의 사람 및 장애물 검출 결과를 통합하여 A* 기반 경로를 생성하고, 검출 오류나 응답 지연 시 경로 표시를 제한하는 보행 보조 시제품입니다.
-
-- **본인 담당** · 4인 팀에서 BEV-CAM 설치·촬영, Raspberry Pi 5와 TOPST AI-G 네트워크 연결 및 SSH/SCP 이미지 전송, YOLOv8s NPU 사람 검출 스모크 테스트, 테스트 이미지 수집·공유를 수행했습니다.
-- **팀 구현** · Pi160 Navigation Core, 보드 간 TCP 통신과 Sequence·CRC32 검증, ROI/Grid Map 기반 A* 탐색, 상태 관리 및 Replay 검증.
-- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A* (팀 전체 시스템 기준)
-
-[Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [팀 Navigation Core 설계](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
-
 ### 🗑️ 음식물쓰레기 관제 시스템
 
 Arduino로 쓰레기통 3개의 적재량을 측정해 Raspberry Pi로 전송하고, 웹 관제와 STM32 현장 알림을 연동했습니다. OpenCV로 모형 지도에 수거 경로를 표시합니다.
@@ -32,6 +22,24 @@ Arduino로 쓰레기통 3개의 적재량을 측정해 Raspberry Pi로 전송하
 [Project-WasteBinMonitor](https://github.com/skarlqja55/Project-WasteBinMonitor)
 
 <img src="https://raw.githubusercontent.com/skarlqja55/Project-WasteBinMonitor/main/docs/images/route-demo.jpg" alt="실제 모형의 웹캠 영상 위에 OpenCV로 표시한 A → C 수거 경로" width="480">
+
+### Pathfinder — NPU 기반 보행 경로 안내 시스템
+
+Raspberry Pi 5와 TOPST AI-G·D3-G의 사람 및 장애물 검출 결과를 통합하여 A* 기반 경로를 생성하고, 검출 오류나 응답 지연 시 경로 표시를 제한하는 보행 보조 시제품입니다.
+
+- **본인 담당** · 4인 팀에서 BEV-CAM 설치·촬영, Raspberry Pi 5와 TOPST AI-G 네트워크 연결 및 SSH/SCP 이미지 전송, YOLOv8s NPU 사람 검출 스모크 테스트, 테스트 이미지 수집·공유를 수행했습니다.
+- **팀 구현** · Pi160 Navigation Core, 보드 간 TCP 통신과 Sequence·CRC32 검증, ROI/Grid Map 기반 A* 탐색, 상태 관리 및 Replay 검증.
+- **기술** · Python, Embedded Linux, Raspberry Pi 5, TOPST NPU, TCP/IP, YOLOv8s, OpenCV, A* (팀 전체 시스템 기준)
+
+[Project-Athena / Pathfinder](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild) · [팀 Navigation Core 설계](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild/src/topst_nav/core)
+
+<img src="assets/pathfinder-demo.jpg" alt="팀 발표용 MOCK 시연 화면: 격자에 장애물과 START–GOAL 우회 경로를 표시한 카메라 영상" width="480">
+
+*팀 시연 영상 42초 장면 — 모의(MOCK) 주행 화면이며, 실제 로버 주행 제어를 구현한 결과는 아닙니다.*
+
+<img src="assets/pathfinder-route-gate.jpg" alt="팀 발표자료의 사람 검출 시 경로 표시 차단 및 재계획 화면 비교" width="480">
+
+*팀 발표자료 8쪽 — 사람 검출 시 경로 숨김과 재계획 예시.*
 
 ### 🎮 STM32 두더지 잡기
 
