@@ -23,19 +23,6 @@ Arduino로 쓰레기통 3개의 적재량을 측정해 Raspberry Pi로 전송하
 
 <img src="https://raw.githubusercontent.com/skarlqja55/Project-WasteBinMonitor/main/docs/images/route-demo.jpg" alt="실제 모형의 웹캠 영상 위에 OpenCV로 표시한 A → C 수거 경로" width="480">
 
-### 🧭 Pathfinder — NPU 기반 보행 경로 안내 시스템
-
-Raspberry Pi 5에서 TOPST AI-G의 YOLOv8s 사람 검출 결과와 D3-G의 OpenCV 장애물 검출 결과를 통합하여 A* 경로를 표시합니다. 사람 검출·응답 오류·지연이 발생하면 경로 표시를 제한하는 시제품입니다.
-
-- **담당** · 4인 팀의 공식 Pi160 Core 담당. 직접 수행한 작업은 BEV-CAM 설치·촬영, Raspberry Pi 5–TOPST AI-G 네트워크 연결, SSH/SCP 이미지 전송, NPU 사람 검출 검증 및 테스트 이미지 수집입니다. Core 상세 구현은 팀 결과물입니다.
-- **기술** · Raspberry Pi 5, Embedded Linux, TOPST NPU, TCP/IP, Python, YOLOv8s, OpenCV, A* (팀 시스템 기준)
-
-[Project-Pathfinder](https://github.com/skarlqja55/Project-Pathfinder) · [팀 원본 저장소](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild)
-
-<img src="assets/pathfinder-demo.jpg" alt="팀 발표용 MOCK 시연 화면: 격자에 장애물과 START–GOAL 우회 경로를 표시한 카메라 영상" width="480">
-
-*팀 MOCK 시연 화면 — 실제 로버 주행 제어는 포함하지 않습니다.*
-
 ### 🎮 STM32 두더지 잡기
 
 STM32에서 버튼 7개와 LED로 두더지 잡기 게임을 구현했습니다. 조이스틱과 LCD1602로 메뉴를 조작하며, 점수·사운드·순위 기록을 제공합니다.
@@ -57,6 +44,19 @@ STM32에서 버튼 7개와 LED로 두더지 잡기 게임을 구현했습니다.
 [Project-PillClassification](https://github.com/skarlqja55/Project-PillClassification)
 
 <img src="https://raw.githubusercontent.com/skarlqja55/Project-PillClassification/main/main_screen.png" alt="웹캠 영상과 알약 유형별 개수 및 예상 일수를 표시하는 PySide6 실행 화면" width="480">
+
+### 🧭 Pathfinder — NPU 기반 보행 경로 안내 시스템
+
+Raspberry Pi 5에서 TOPST AI-G의 YOLOv8s 사람 검출 결과와 D3-G의 OpenCV 장애물 검출 결과를 통합하여 A* 경로를 표시합니다. 사람 검출·응답 오류·지연이 발생하면 경로 표시를 제한하는 시제품입니다.
+
+- **담당** · 4인 팀의 공식 Pi160 Core 담당. 직접 수행한 작업은 BEV-CAM 설치·촬영, Raspberry Pi 5–TOPST AI-G 네트워크 연결, SSH/SCP 이미지 전송, NPU 사람 검출 검증 및 테스트 이미지 수집입니다. Core 상세 구현은 팀 결과물입니다.
+- **기술** · Raspberry Pi 5, Embedded Linux, TOPST NPU, TCP/IP, Python, YOLOv8s, OpenCV, A* (팀 시스템 기준)
+
+[Project-Pathfinder](https://github.com/skarlqja55/Project-Pathfinder) · [팀 원본 저장소](https://github.com/Ljunh23/Project-Athena/tree/main/topst-rebuild)
+
+<img src="assets/pathfinder-demo.jpg" alt="팀 발표용 MOCK 시연 화면: 격자에 장애물과 START–GOAL 우회 경로를 표시한 카메라 영상" width="480">
+
+*팀 MOCK 시연 화면 — 실제 로버 주행 제어는 포함하지 않습니다.*
 
 ## Tech Stack
 
@@ -94,4 +94,4 @@ STM32에서 버튼 7개와 LED로 두더지 잡기 게임을 구현했습니다.
 ## Currently Learning
 
 - Yocto 기반 임베디드 Linux 이미지 구성 및 BSP
-- C++ 시스템 통합, CAN·ROS 2 기반 스마트 물류 자동화 프로젝트 (개발 중)
+- C++ 중앙 Core 상태 머신·TCP/IPC 통신 기반 스마트 물류 자동화 팀 프로젝트 개발 중 (CAN·ROS 2 연동 준비)
