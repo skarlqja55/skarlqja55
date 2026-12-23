@@ -34,17 +34,6 @@ STM32에서 버튼 7개와 LED로 두더지 잡기 게임을 구현했습니다.
 
 <img src="https://raw.githubusercontent.com/skarlqja55/Project-STM32-WhackAMole/main/docs/game-board.jpg" alt="STM32 보드, LCD1602, 버튼 7개와 LED를 배선한 게임 시제품" width="480">
 
-### 💊 알약 분류 및 개수 카운팅
-
-웹캠 영상에서 세 종류의 알약을 검출해 개수를 집계합니다. 하루 섭취 수량을 입력하면 화면에 며칠분인지 표시합니다.
-
-- **담당** · 2인 팀에서 라벨링·모델 학습을 함께 하고 PySide6 화면 설계와 통합 디버깅을 맡았습니다.
-- **기술** · Python, YOLOv8s, OpenCV, PySide6
-
-[Project-PillClassification](https://github.com/skarlqja55/Project-PillClassification)
-
-<img src="https://raw.githubusercontent.com/skarlqja55/Project-PillClassification/main/main_screen.png" alt="웹캠 영상과 알약 유형별 개수 및 예상 일수를 표시하는 PySide6 실행 화면" width="480">
-
 ### 🧭 Pathfinder — NPU 기반 보행 경로 안내 시스템
 
 Raspberry Pi 5에서 TOPST AI-G의 YOLOv8s 사람 검출 결과와 D3-G의 OpenCV 장애물 검출 결과를 통합하여 A* 경로를 표시합니다. 사람 검출·응답 오류·지연이 발생하면 경로 표시를 제한하는 시제품입니다.
@@ -57,6 +46,17 @@ Raspberry Pi 5에서 TOPST AI-G의 YOLOv8s 사람 검출 결과와 D3-G의 OpenC
 <img src="assets/pathfinder-demo.jpg" alt="팀 발표용 MOCK 시연 화면: 격자에 장애물과 START–GOAL 우회 경로를 표시한 카메라 영상" width="480">
 
 *팀 MOCK 시연 화면 — 실제 로버 주행 제어는 포함하지 않습니다.*
+
+### 💊 알약 분류 및 개수 카운팅
+
+웹캠 영상에서 세 종류의 알약을 검출해 개수를 집계합니다. 하루 섭취 수량을 입력하면 화면에 며칠분인지 표시합니다.
+
+- **담당** · 2인 팀에서 라벨링·모델 학습을 함께 하고 PySide6 화면 설계와 통합 디버깅을 맡았습니다.
+- **기술** · Python, YOLOv8s, OpenCV, PySide6
+
+[Project-PillClassification](https://github.com/skarlqja55/Project-PillClassification)
+
+<img src="https://raw.githubusercontent.com/skarlqja55/Project-PillClassification/main/main_screen.png" alt="웹캠 영상과 알약 유형별 개수 및 예상 일수를 표시하는 PySide6 실행 화면" width="480">
 
 ## Tech Stack
 
